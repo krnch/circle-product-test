@@ -1,6 +1,6 @@
-# Circle QA — 2026-12-15T14:10Z
+# Circle QA — 2026-12-16T08:43Z
 
-Run: https://github.com/krnch/circle-product-test/actions/runs/49559018039 (public-smoke: failure, logged-in-journey: success)
+Run: https://github.com/krnch/circle-product-test/actions/runs/49755784736 (public-smoke: failure, logged-in-journey: success)
 
 | job | case | status | note |
 |---|---|---|---|
