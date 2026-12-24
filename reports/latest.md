@@ -1,20 +1,20 @@
-# Circle QA — 2026-12-23T23:14Z
+# Circle QA — 2026-12-24T06:24Z
 
-Run: https://github.com/krnch/circle-product-test/actions/runs/51460913317 (public-smoke: failure, logged-in-journey: success)
+Run: https://github.com/krnch/circle-product-test/actions/runs/51525701342 (public-smoke: failure, logged-in-journey: failure)
 
 | job | case | status | note |
 |---|---|---|---|
 | public | login_ui | FAIL |  |
-| public | register_ui | PASS |  |
-| public | signup_validation | PASS |  |
+| public | register_ui | FAIL |  |
+| public | signup_validation | FAIL |  |
 | public | catalog_ui | BLOCKED | auth_only_route |
 | public | console_errors | BLOCKED | vm_only |
 | public | perf_timings | PASS |  |
 | public | a11y_basics | PASS |  |
-| public | navigation | PASS |  |
+| public | navigation | FAIL |  |
 | public | payment | BLOCKED |  |
-| auth | catalog_ui | PASS |  |
-| auth | auth_login | PASS |  |
-| auth | auth_browse | PASS |  |
-| auth | auth_reload | PASS |  |
-| auth | auth_logout | PASS |  |
+| auth | catalog_ui | BLOCKED | login_failed |
+| auth | auth_login | FAIL | locator.fill: Timeout 15000ms exceeded. url=/login auth=refresh:401,code/options:200,oauth/providers:200 |
+| auth | auth_browse | BLOCKED | login_failed |
+| auth | auth_reload | BLOCKED | login_failed |
+| auth | auth_logout | BLOCKED | login_failed |
