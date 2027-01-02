@@ -1,6 +1,6 @@
-# Circle QA — 2027-01-01T20:03Z
+# Circle QA — 2027-01-02T06:46Z
 
-Run: https://github.com/krnch/circle-product-test/actions/runs/53191633131 (public-smoke: failure, logged-in-journey: failure)
+Run: https://github.com/krnch/circle-product-test/actions/runs/53261723849 (public-smoke: failure, logged-in-journey: failure)
 
 | job | case | status | note |
 |---|---|---|---|
@@ -14,7 +14,7 @@ Run: https://github.com/krnch/circle-product-test/actions/runs/53191633131 (publ
 | public | navigation | FAIL |  |
 | public | payment | BLOCKED |  |
 | auth | catalog_ui | BLOCKED | login_failed |
-| auth | auth_login | FAIL | locator.fill: Timeout 15000ms exceeded. url=/login auth=refresh:401,code/options:200,oauth/providers:200 |
+| auth | auth_login | FAIL | locator.fill: Timeout 15000ms exceeded. url=/login auth=refresh:401,oauth/providers:200,code/options:200 |
 | auth | auth_browse | BLOCKED | login_failed |
 | auth | auth_reload | BLOCKED | login_failed |
 | auth | auth_logout | BLOCKED | login_failed |
